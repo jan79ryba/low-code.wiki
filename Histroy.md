@@ -1,0 +1,1 @@
+The idea of this framework was quite simple: build a low-code framework which can be used for example for smarthouse control but engouth flexible to be easlly extended.
