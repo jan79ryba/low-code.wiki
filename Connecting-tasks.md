@@ -5,7 +5,7 @@ The following workflow can be defined in the xml:
 <Configuration>
     <task class="lowcode.tasks.time.TimePeriodStart" id="1" >
         <parameters>
-            <parameter id = "1" value = "4000"/>
+            <parameter id="1" value="4000"/>
         </parameters>
         <outputs>
             <output id="1" task="2" input="1" />
@@ -13,7 +13,7 @@ The following workflow can be defined in the xml:
     </task>
     <task class="lowcode.tasks.text.ConstantText" id="2">
         <parameters>
-            <parameter id = "1" value = "Hello word example"/>
+            <parameter id="1" value="Hello word example"/>
         </parameters>
         <outputs>
             <output id="1" task="3" input="1" />
