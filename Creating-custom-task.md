@@ -1,4 +1,4 @@
-The easiest way to create a custom task is to extend class TaskImpl.
+The easiest way to create a custom task is to extend class TaskImp.
 
 We have to overwrite two methods:
 
