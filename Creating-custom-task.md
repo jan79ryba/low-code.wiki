@@ -1,6 +1,7 @@
-The easiest way to create a custom task is to extend class Task Impl().
+The easiest way to create a custom task is to extend class TaskImpl.
 
 We have to overwrite two methods:
+
 ```java
 public boolean isReady()
 public void execute()
