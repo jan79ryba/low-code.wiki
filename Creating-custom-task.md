@@ -12,7 +12,7 @@ Method **_isReady()_** is used to check if the task is ready to be executed.
 Method **_execute()_** is the main method of the task. In that method, the whole "magic" is happening. IMPORTANT! In this method we need to reset all parameters that are used in method **_isReady()_** otherwise **_execute()_** method will be called continuously
 
 
-Let's create a simple task that multiplies the signal by giving a parameter. 
+Let's create a simple task that multiplies the signal by the value given as a parameter. 
 
 ```java
 public class MultiplierSignals extends TaskImp {
