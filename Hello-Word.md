@@ -4,7 +4,7 @@ _Every 4 sec a text "Hello word example" will be logged to the console using log
 
 ![hello_word](https://github.com/jan79ryba/low-code/assets/48435253/778eb162-7d6d-4f5a-892c-0fc946302bbd)
 
-The following workflow can be defined in the xml:
+The workflow can be defined in the xml as follow:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
