@@ -1,3 +1,6 @@
+Let's create a simple "Hello Word" example. Our logic will be as following: 
+Every 4 sec a text "Hello word example" will be logged to the console using log4j.
+
 The following workflow can be defined in the xml:
 
 ```xml
