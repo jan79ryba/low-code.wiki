@@ -1,5 +1,8 @@
-Let's create a simple "Hello Word" example. Our logic will be as following: 
-Every 4 sec a text "Hello word example" will be logged to the console using log4j.
+Let's create a simple "Hello Word" example:
+
+_Every 4 sec a text "Hello word example" will be logged to the console using log4j._
+
+![hello_word](https://github.com/jan79ryba/low-code/assets/48435253/778eb162-7d6d-4f5a-892c-0fc946302bbd)
 
 The following workflow can be defined in the xml:
 
